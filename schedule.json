@@ -163,5 +163,71 @@
     "sanji": "10/20(火)12:00\n～\n10/21(水)23:59",
     "ippan": "10/22(木)\n12:00～",
     "ticketOverview": "詳細は\nこちら"
+  },
+  {
+    "matchDate": "明治安田J1\n第22節\n2/21(日)",
+    "round": "FC町田ゼルビア\n[日産スタジアム]\nK.O. 14:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "1/16(土)12:00\n(駐車券18:00)\n～\n1/19(火)23:59",
+    "niji": "1/17(日)12:00\n～\n1/19(火)23:59",
+    "sanji": "1/18(月)12:00\n～\n1/19(火)23:59",
+    "ippan": "1/20(水)\n12:00～",
+    "ticketOverview": "ユニ付\nチケット\n販売試合"
+  },
+  {
+    "matchDate": "明治安田J1\n第23節\n2/27(土)",
+    "round": "セレッソ大阪\n[日産スタジアム]\nK.O. 15:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "1/16(土)12:30\n(駐車券18:30)\n～\n1/19(火)23:59",
+    "niji": "1/17(日)12:30\n～\n1/19(火)23:59",
+    "sanji": "1/18(月)12:30\n～\n1/19(火)23:59",
+    "ippan": "1/20(水)\n12:30～",
+    "ticketOverview": "マフラー付\nチケット\n販売試合"
+  },
+  {
+    "matchDate": "明治安田J1\n第26節\n3/14(日)",
+    "round": "アビスパ福岡\n[日産スタジアム]\nK.O. 14:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "2/6(土)12:00\n(駐車券18:00)\n～\n2/9(火)23:59",
+    "niji": "2/7(日)12:00\n～\n2/9(火)23:59",
+    "sanji": "2/8(月)12:00\n～\n2/9(火)23:59",
+    "ippan": "2/10(水)\n12:00～",
+    "ticketOverview": ""
+  },
+  {
+    "matchDate": "明治安田J1\n第27節\n3/20(土)",
+    "round": "浦和レッズ\n[日産スタジアム]\nK.O. 14:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "2/14(日)12:00\n(駐車券18:00)\n～\n2/17(水)23:59",
+    "niji": "2/15(月)12:00\n～\n2/17(水)23:59",
+    "sanji": "2/16(火)12:00\n～\n2/17(水)23:59",
+    "ippan": "2/18(木)\n12:00～",
+    "ticketOverview": ""
+  },
+  {
+    "matchDate": "明治安田J1\n第29節\n4/10(土)",
+    "round": "サンフレッチェ広島\n[日産スタジアム]\nK.O. 14:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "2/28(日)12:00\n(駐車券18:00)\n～\n3/3(水)23:59",
+    "niji": "3/1(月)12:00\n～\n3/3(水)23:59",
+    "sanji": "3/2(火)12:00\n～\n3/3(水)23:59",
+    "ippan": "3/4(木)\n12:00～",
+    "ticketOverview": ""
+  },
+  {
+    "matchDate": "明治安田J1\n第30節\n4/17(土)",
+    "round": "柏レイソル\n[日産スタジアム]\nK.O. 14:00",
+    "personalSeasonTicket": "○",
+    "corporateSeasonTicket": "○",
+    "ichiji": "3/7(日)12:00\n(駐車券18:00)\n～\n3/10(水)23:59",
+    "niji": "3/8(月)12:00\n～\n3/10(水)23:59",
+    "sanji": "3/9(火)12:00\n～\n3/10(水)23:59",
+    "ippan": "3/11(木)\n12:00～",
+    "ticketOverview": ""
   }
 ]
